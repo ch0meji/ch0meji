@@ -25,3 +25,7 @@ Bitcoinを実店舗で使いながら、Lightning、Nostr、セルフホスト�
 - X: https://x.com/ch0meji
 - 株式会社COCOROTUS: https://cocorotus.com/
 - Bitcoin関連サイト: https://bitcoinhold.net/
+
+## 設計判断（ADR）
+
+重要な判断の理由と根拠は [ADR一覧](docs/adr/README.md) に記録します。既存の仕様・作業規則・進捗記録は引き続き参照してください。
